@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student Profile App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <h1>Student Profile Application</h1>
+
+
+    <!-- Form -->
+    <div class="form-container">
+
+        <input type="number"
+               id="studentID"
+               placeholder="Student ID">
+
+        <input type="text"
+               id="firstName"
+               placeholder="First Name">
+
+        <input type="text"
+               id="lastName"
+               placeholder="Last Name">
+
+        <input type="text"
+               id="fullName"
+               placeholder="Full Name"
+               readonly>
+
+        <input type="date"
+               id="birthDate">
+
+        <button onclick="addStudent()">
+            Add Student
+        </button>
+
+    </div>
+
+
+
+    <!-- Export / Import Buttons -->
+    <div class="buttons">
+
+        <button onclick="exportJSON()">
+            Export JSON
+        </button>
+
+        <button onclick="exportCSV()">
+            Export CSV
+        </button>
+
+        <input type="file"
+               id="importJSON"
+               accept=".json">
+
+        <button onclick="importJSON()">
+            Import JSON
+        </button>
+
+        <input type="file"
+               id="importCSV"
+               accept=".csv">
+
+        <button onclick="importCSV()">
+            Import CSV
+        </button>
+
+    </div>
+
+
+
+    <!-- Table -->
+    <table id="studentTable">
+
+        <thead>
+
+            <!-- Header Row -->
+            <tr>
+
+                <th>ID</th>
+
+                <th>First Name</th>
+
+                <th>Last Name</th>
+
+                <th>Full Name</th>
+
+                <th>Birth Date</th>
+
+                <th>Actions</th>
+
+            </tr>
+
+
+            <!-- Search Row -->
+            <tr>
+
+                <th>
+                    <input type="text"
+                           id="searchID"
+                           placeholder="Search ID"
+                           onkeyup="searchStudents()">
+                </th>
+
+                <th>
+                    <input type="text"
+                           id="searchFirst"
+                           placeholder="Search First"
+                           onkeyup="searchStudents()">
+                </th>
+
+                <th>
+                    <input type="text"
+                           id="searchLast"
+                           placeholder="Search Last"
+                           onkeyup="searchStudents()">
+                </th>
+
+                <th>
+                    <input type="text"
+                           id="searchFull"
+                           placeholder="Search Full"
+                           onkeyup="searchStudents()">
+                </th>
+
+                <th>
+                    <input type="text"
+                           id="searchBirth"
+                           placeholder="Search Birth"
+                           onkeyup="searchStudents()">
+                </th>
+
+                <th></th>
+
+            </tr>
+
+        </thead>
+
+
+        <tbody>
+
+        </tbody>
+
+    </table>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
